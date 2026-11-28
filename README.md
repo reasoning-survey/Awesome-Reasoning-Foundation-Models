@@ -1222,6 +1222,9 @@ MathBench: A Comprehensive Multi-Level Difficulty Mathematics Evaluation Dataset
 
 <br>
 
+- `2026/07` | `SSLogic` | [Scaling the Scaling Logic: Agentic Meta-Synthesis of Logic Reasoning](https://proceedings.mlr.press/v306/liu26ew.html)
+[Code](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)
+
 - `2024/12` | `FLDx2` | [Enhancing Reasoning Capabilities of LLMs via Principled Synthetic Logic Corpus](https://arxiv.org/abs/2411.12498)
 \-
 
