@@ -2159,6 +2159,9 @@ Large Language Models Encode Clinical Knowledge <br>
 
 #### 3.9.7 Long-Chain Reasoning
 
+- `2025/05` | `Interleaved Reasoning` | [Interleaved Reasoning for Large Language Models via Reinforcement Learning](https://arxiv.org/abs/2505.19640)
+\-
+
 - `2022/12` | `Fine-tune-CoT` | [Large Language Models Are Reasoning Teachers](https://arxiv.org/abs/2212.10071)
 \-
 
