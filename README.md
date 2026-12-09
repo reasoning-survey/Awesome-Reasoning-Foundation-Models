@@ -2416,6 +2416,11 @@ Large Language Models Encode Clinical Knowledge <br>
 
 ##### d. Others
 
+- `2026/10` | `LEV` | [LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951)
+\-
+[[Code](https://github.com/OpenLAIR/lev)]
+[[Project](https://openlair.github.io/lev/)]
+
 - `2023/09` | `StreamingLLM` | [Efficient Streaming Language Models with Attention Sinks](https://arxiv.org/abs/2309.17453)
 \-
 
