@@ -2463,6 +2463,7 @@ Large Language Models Encode Clinical Knowledge <br>
     - [c. Prompt Tuning](#c-prompt-tuning)
     - [d. Partial Parameter Tuning](#d-partial-parameter-tuning)
     - [e. Mixture-of-Modality Adaption](#e-mixture-of-modality-adaption)
+  - [4.2.3 Training Objectives](#423-training-objectives)
 
 #### 4.2.1 Data
 
@@ -2593,6 +2594,11 @@ LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models <br>
 \-
 
 - `2023/02` | `RepAdapter` | [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106)
+\-
+
+#### 4.2.3 Training Objectives
+
+- `2026/07` | `LP-SFT` | [LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning](https://arxiv.org/abs/2607.04733)
 \-
 
 ---
