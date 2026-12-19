@@ -2718,6 +2718,12 @@ LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models <br>
 
 ##### b. Offline Human Preference Training
 
+- `2026/07` | `LongMab-PO` | [Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization](https://aclanthology.org/2026.acl-long.161/) (ACL 2026 Oral)
+\-
+[[Paper](https://aclanthology.org/2026.acl-long.161/)]
+[[Code](https://github.com/NEUIR/LongMab-PO)]
+[[Project](https://passionate11.github.io/LongMab-PO-project-page/)]
+
 - `2023/06` | `PRO` | [Preference Ranking Optimization for Human Alignment](https://arxiv.org/abs/2306.17492)
 \-
 
